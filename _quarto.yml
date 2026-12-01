@@ -5,15 +5,28 @@ project:
 website:
   title: "Sambhav Goyal"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - href: courses.qmd
         text: Learnt Courses
-      - href: additionalpages/hobbies.qmd
-        text: Daily life
       - href: additionalpages/skills.qmd
         text: Skills
+      - sidebar:hobbies
+  
+  sidebar:
+    - id: hobbies
+      title: "hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - additionalpages/dang1.qmd
+        - additionalpages/dang2.qmd
+        
 
 format:
   html:

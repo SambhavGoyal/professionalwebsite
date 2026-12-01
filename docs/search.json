@@ -2,8 +2,50 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "professionalwebsite",
+    "title": "Sambhav Goyal",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I am Sambhav Goyal, a PhD student at UBC Vancouver. Here is my Education:\n\nB.Tech. from IIT Jammu (2024)\nM.A.Sc. from UBC Vancouver (2026)"
+  },
+  {
+    "objectID": "index.html#hey",
+    "href": "index.html#hey",
+    "title": "Sambhav Goyal",
+    "section": "",
+    "text": "I am Sambhav Goyal, a PhD student at UBC Vancouver. Here is my Education:\n\nB.Tech. from IIT Jammu (2024)\nM.A.Sc. from UBC Vancouver (2026)"
+  },
+  {
+    "objectID": "additionalpages/hobbies.html",
+    "href": "additionalpages/hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "Love to play games\nGym\nExploring"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Courses I have studied:"
+  },
+  {
+    "objectID": "courses.html#at-ubc-vancouver",
+    "href": "courses.html#at-ubc-vancouver",
+    "title": "Courses",
+    "section": "At UBC Vancouver",
+    "text": "At UBC Vancouver\n\nSTAT545A\nSTAT545B\nCIVL585"
+  },
+  {
+    "objectID": "courses.html#at-iit-jammu",
+    "href": "courses.html#at-iit-jammu",
+    "title": "Courses",
+    "section": "At IIT Jammu",
+    "text": "At IIT Jammu"
+  },
+  {
+    "objectID": "additionalpages/skills.html",
+    "href": "additionalpages/skills.html",
+    "title": "skills",
+    "section": "",
+    "text": "Damn I dont know"
   }
 ]

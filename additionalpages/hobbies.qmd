@@ -1,0 +1,10 @@
+---
+title: "Hobbies"
+format: html
+---
+
+- Love to play games
+
+- Gym
+
+- Exploring

@@ -3,11 +3,17 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome to Earth!"
+  title: "Sambhav Goyal"
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: courses.qmd
+        text: Learnt Courses
+      - href: additionalpages/hobbies.qmd
+        text: Daily life
+      - href: additionalpages/skills.qmd
+        text: Skills
 
 format:
   html:

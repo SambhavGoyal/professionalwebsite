@@ -1,11 +1,21 @@
 ---
-title: "professionalwebsite"
+title: "Sambhav Goyal"
+about:
+  template: jolla
+  image: images/Sambhav.jpeg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/SambhavGoyal
+    - icon: linkedin
+      text: Linkedin
+      href: https://ca.linkedin.com/in/sambhavgoyal2208
 ---
 
-This is a Quarto website.
+## Hey!!!!!
+I am Sambhav Goyal, a PhD student at UBC Vancouver. Here is my Education:
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+- B.Tech. from IIT Jammu (2024)
 
-```{r}
-1 + 1
-```
+- M.A.Sc. from UBC Vancouver (2026)
+

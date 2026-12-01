@@ -1,0 +1,6 @@
+---
+title: "skills"
+format: html
+---
+
+Damn I dont know

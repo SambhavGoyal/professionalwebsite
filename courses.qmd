@@ -1,0 +1,14 @@
+---
+title: "Courses"
+format: html
+---
+
+Courses I have studied:
+
+## At UBC Vancouver
+
+- [STAT545A](https://ubc-stat.github.io/stat545/)
+- [STAT545B](https://ubc-stat.github.io/stat545/)
+- CIVL585
+
+## At IIT Jammu
